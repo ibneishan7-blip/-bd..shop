@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BD Shop — অনলাইন শপ</title>
+<style>
+:root{--green:#087f5b;--dark:#12352b;--bg:#f5f8f6;--muted:#66756e}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif;background:var(--bg);color:#17251f}
+header{background:#fff;position:sticky;top:0;z-index:2;box-shadow:0 2px 12px #102b1b12}
+.nav{max-width:1050px;margin:auto;padding:14px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-size:24px;font-weight:850;color:var(--green);letter-spacing:.3px}
+.cart{border:0;border-radius:999px;background:#e6f5ee;color:var(--green);padding:10px 14px;font-weight:700}
+.hero{max-width:1050px;margin:24px auto;padding:28px 20px}
+.hero-inner{background:linear-gradient(120deg,#dff5e9,#f4fbf6);border-radius:24px;padding:34px 26px}
+.hero h1{font-size:clamp(28px,6vw,46px);line-height:1.2;margin:0 0 10px;color:var(--dark)}
+.hero p{color:#486258;margin:0 0 20px}
+.search{width:100%;max-width:440px;padding:13px 15px;border:1px solid #cbded2;border-radius:12px;font-size:16px;background:white}
+main{max-width:1050px;margin:0 auto;padding:0 20px 40px}
+.section-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:8px 0 16px}
+.section-title h2{margin:0;font-size:23px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:16px}
+.card{background:white;border:1px solid #e6eee8;border-radius:18px;overflow:hidden;box-shadow:0 5px 18px #173a2410}
+.pic{height:145px;display:grid;place-items:center;background:#edf7f0;font-size:58px}
+.info{padding:15px}
+.info h3{margin:0 0 6px;font-size:18px}
+.info p{margin:0 0 12px;color:var(--muted);font-size:14px}
+.price{font-weight:800;color:var(--green);font-size:18px}
+.add{display:block;width:100%;margin-top:12px;border:0;border-radius:10px;padding:11px;background:var(--green);color:white;font-weight:700;font-size:15px}
+.note{margin-top:24px;background:#fff8e7;border:1px solid #f2e2b5;border-radius:14px;padding:14px;color:#6a5520;font-size:14px}
+footer{text-align:center;color:var(--muted);padding:22px 15px;border-top:1px solid #e2ebe5;background:white;font-size:14px}
+@media(max-width:520px){.hero{padding:16px 12px;margin:10px auto}.hero-inner{padding:26px 18px}.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pic{height:110px;font-size:44px}.info{padding:11px}.info h3{font-size:15px}.info p{font-size:12px}.price{font-size:16px}.add{font-size:13px;padding:9px}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="brand">🛍️ BD Shop</div><button class="cart" id="cart">কার্ট: ০</button></div></header>
+<section class="hero"><div class="hero-inner">
+<h1>স্বাগতম BD Shop-এ!</h1>
+<p>পছন্দের জিনিস খুঁজে নাও এক জায়গায়।</p>
+<input class="search" id="search" type="search" placeholder="পণ্য খুঁজুন..." aria-label="পণ্য খুঁজুন">
+</div></section>
+<main>
+<div class="section-title"><h2>জনপ্রিয় পণ্য</h2><span style="color:#66756e;font-size:13px">ডেমো শপ</span></div>
+<div class="products" id="products">
+<article class="card" data-name="নোটবুক"><div class="pic">📒</div><div class="info"><h3>নোটবুক</h3><p>পড়াশোনার জন্য</p><span class="price">৳ ৮০</span><button class="add">কার্টে যোগ করো</button></div></article>
+<article class="card" data-name="পানির বোতল"><div class="pic">🥤</div><div class="info"><h3>পানির বোতল</h3><p>দৈনন্দিন ব্যবহারের জন্য</p><span class="price">৳ ১৫০</span><button class="add">কার্টে যোগ করো</button></div></article>
+<article class="card" data-name="ব্যাকপ্যাক"><div class="pic">🎒</div><div class="info"><h3>ব্যাকপ্যাক</h3><p>স্কুল ও ভ্রমণের জন্য</p><span class="price">৳ ৬৫০</span><button class="add">কার্টে যোগ করো</button></div></article>
+<article class="card" data-name="ঘড়ি"><div class="pic">⌚</div><div class="info"><h3>ঘড়ি</h3><p>সাধারণ ডিজাইন</p><span class="price">৳ ৪৫০</span><button class="add">কার্টে যোগ করো</button></div></article>
+</div>
+<div class="note">এটি শেখার জন্য তৈরি ডেমো ওয়েবসাইট। এখানে দেখানো পণ্য ও দাম নমুনা—বাস্তব অর্ডার বা পেমেন্ট চালু নেই। ব্যবসা শুরু করার আগে অভিভাবকের সাহায্যে বিক্রেতার অনুমতি, পণ্যের দাম ও ডেলিভারির নিয়ম ঠিক করে নেবে।</div>
+</main>
+<footer>© 2027 BD Shop · তোমার অনলাইন শপের প্রথম ধাপ</footer>
+<script>
+let count=0;
+const cart=document.getElementById('cart');
+document.querySelectorAll('.add').forEach(btn=>btn.addEventListener('click',()=>{
+ count++; cart.textContent='কার্ট: '+count;
+ btn.textContent='যোগ হয়েছে ✓';
+ setTimeout(()=>btn.textContent='কার্টে যোগ করো',900);
+}));
+document.getElementById('search').addEventListener('input',e=>{
+ const q=e.target.value.trim().toLowerCase();
+ document.querySelectorAll('.card').forEach(card=>{
+  card.style.display=card.dataset.name.toLowerCase().includes(q)?'':'none';
+ });
+});
+</script>
+</body>
+</html>
